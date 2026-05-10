@@ -1,0 +1,4 @@
+/workspace/
+scripts/*.iso
+scripts/*.iso.sha1
+scripts/*.iso.sha256
